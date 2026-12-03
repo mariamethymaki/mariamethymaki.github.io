@@ -9,21 +9,39 @@
 
 }
 
+/* Site font: artitextures basic (Maria Methimaki) - min 300, med 400, max 700 */
+@font-face {
+  font-family: 'artitextures basic';
+  src: url('../fonts/artitextures-basic-min.woff2') format('woff2'), url('../fonts/artitextures-basic-min.woff') format('woff');
+  font-weight: 300; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'artitextures basic';
+  src: url('../fonts/artitextures-basic.woff2') format('woff2'), url('../fonts/artitextures-basic.woff') format('woff');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'artitextures basic';
+  src: url('../fonts/artitextures-basic-max.woff2') format('woff2'), url('../fonts/artitextures-basic-max.woff') format('woff');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
 body {
     /*padding-top: 80px;*/
     /*padding-bottom: 40px;*/
-    font-family: 'Montserrat', 'Noto Sans', sans-serif;
-    font-weight: 300;
+    font-family: 'artitextures basic', 'Montserrat', 'Noto Sans', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.05em;
     background:transparent;
     color: #333333;
-    font-size: 13px;
-    line-height: 18px;
+    font-size: 17px;
+    line-height: 24px;
 }
 
 /* Navbar styles*/
 .navbar {
-    font-size: 14px;
-    line-height: 24px;
+    font-size: 18px;
+    line-height: 31px;
     padding-top: 0px;
     padding-bottom: 0px;
     margin-bottom: 28px;
@@ -53,8 +71,8 @@ body {
 
 
 .navbar-brand {
-    font-size: 14px;
-    line-height: 24px;
+    font-size: 18px;
+    line-height: 31px;
     color: #0a0a0a;
     padding: 10px 20px 3px !important;
     text-decoration: none;
@@ -67,12 +85,12 @@ body {
 
 
 .navbar .navbar-nav > li { 
-    font-size: 12px;
+    font-size: 16px;
 }
 
 .navbar .navbar-nav > li > a {
     padding: 10px 10px 4px;
-    line-height: 24px !important;
+    line-height: 31px !important;
     color: #0a0a0a;
     text-decoration: none;
     text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
@@ -124,11 +142,11 @@ video{
 /*Artwork side menu*/
 .nav-sidemenu{
     padding: 0px 14px;
-    line-height: 18px;
+    line-height: 24px;
 }
 
 .nav-sidemenu .nav >li >a{
-    font-size:13px;
+    font-size:17px;
 }
 
 /* book pages: start the side menu level with the top of the book (its column has 1rem top padding) */
@@ -150,7 +168,7 @@ video{
 
 
 .nav-sidemenu .nav > li > a {
-    font-size: 12px;
+    font-size: 16px;
     color: #0a0a0a;
     padding-bottom: 10px;
     text-align: center;
@@ -164,13 +182,13 @@ video{
 
     .nav-sidemenu .nav > li > a {
         padding-bottom: 0px;
-        font-size:12px;
+        font-size:16px;
     }
  }
 
  @media (max-width: 767px) {
     .nav-sidemenu .nav > li > a {
-        font-size:12px;
+        font-size:16px;
     }
   }
 
@@ -215,9 +233,9 @@ video{
 }
 
 .first-nominedei-page {
-    font-family: 'Montserrat', 'Noto Sans', sans-serif;
-    font-size: 12px;
-    line-height: 18px;
+    font-family: 'artitextures basic', 'Montserrat', 'Noto Sans', sans-serif;
+    font-size: 16px;
+    line-height: 24px;
     text-align: left;
 }
 
@@ -227,9 +245,9 @@ video{
 
 /* the "Pages: a-b" line and the date-code lines of CasaMIaS: same font as the rest of the site (Montserrat) */
 .pages-line {
-    font-family: 'Montserrat', 'Noto Sans', sans-serif;
-    font-size: 12px;
-    line-height: 18px;
+    font-family: 'artitextures basic', 'Montserrat', 'Noto Sans', sans-serif;
+    font-size: 16px;
+    line-height: 24px;
     text-align: left;
 }
 
@@ -250,16 +268,16 @@ video{
 }
 
 .nominedei-description {
-    font-family: 'Montserrat', 'Noto Sans', sans-serif;
-    font-size: 16px;
-    line-height: 15px;
+    font-family: 'artitextures basic', 'Montserrat', 'Noto Sans', sans-serif;
+    font-size: 21px;
+    line-height: 20px;
     text-align: justify;
     padding-right: 30px;
 }
 
 @media (max-width: 767px) {
     .nominedei-description {
-        font-size:16px;
+        font-size:21px;
         padding-left: 30px;
         padding-right: 30px;
     }
@@ -292,8 +310,8 @@ video{
 }
 
 .tetradio-description {
-    font-size: 13px;
-    line-height: 18px;
+    font-size: 17px;
+    line-height: 24px;
     padding-right: 30px;
 }
 
@@ -316,7 +334,7 @@ video{
 
 @media (max-width: 767px) {
     .tetradio-description {
-        font-size:13px;
+        font-size:17px;
         padding-left: 30px;
         padding-right: 30px;
     }
@@ -340,8 +358,8 @@ video{
 }
 
 .apokalypsi-description {
-    font-size: 13px;
-    line-height: 18px;
+    font-size: 17px;
+    line-height: 24px;
     padding-right: 30px;
 }
 
@@ -359,7 +377,7 @@ video{
 
 @media (max-width: 767px) {
     .apokalypsi-description {
-        font-size:13px;
+        font-size:17px;
         padding-left: 30px;
         padding-right: 30px;
     }
@@ -452,8 +470,8 @@ video{
 }
 
 .carousel-description {
-    font-size: 13px;
-    line-height: 13px;
+    font-size: 17px;
+    line-height: 17px;
     padding-top: 12px;
     padding-right: 2px;
     text-align: right;
@@ -468,7 +486,7 @@ video{
     text-align: right;
     padding-right: 2px;
     padding-top: 12px;
-    font-size: 12px;
+    font-size: 16px;
 }
 
 .description-reference a{
@@ -539,36 +557,6 @@ video{
 }
 
 
-@media (min-width:768px) and (max-width: 991.98px){
-    .hotel-carousel {
-        width: 100%;
-        max-width: 540px;
-        height: auto;
-        padding-left: 0;
-        padding-right: 0;
-    }
-}
-
-@media (min-width: 992px) and (max-width:1199.98px) {
-    .hotel-carousel{
-        width: 100%;
-        max-width: 700px;
-        height: auto;
-        padding-left: 0;
-        padding-right: 0;
-    }
-} 
-
-@media (min-width:1200px) {
-    .hotel-carousel{
-        width: 100%;
-        max-width: 900px;
-        height: auto;
-        padding-left: 0;
-        padding-right: 0;
-    }
-} 
-
 /*logoria vimeo video and container styles*/
 .logoria-container .vimeo-container {
     position: relative;
@@ -586,8 +574,8 @@ video{
 
 .vimeo-text p{
     margin: 0 0 9px;
-    font-size: 13px;
-    line-height: 18px;
+    font-size: 17px;
+    line-height: 24px;
     margin-block-end: 9px !important;
     margin-bottom: 9px;
 }
@@ -623,7 +611,7 @@ video{
     }
 
     .vimeo-text p{
-        font-size: 12px;
+        font-size: 16px;
     }
 }
 
@@ -641,7 +629,7 @@ video{
     }
 
     .vimeo-text p{
-        font-size: 12px;
+        font-size: 16px;
     }
 }
 
@@ -685,7 +673,7 @@ video{
     }
 
     .vimeo-text p{
-        font-size: 12px;
+        font-size: 16px;
     }
 }
 
@@ -703,7 +691,7 @@ video{
     }
 
     .vimeo-text p{
-        font-size: 12px;
+        font-size: 16px;
     }
 }
 
@@ -721,14 +709,14 @@ video{
     }
 
     .vimeo-text p{
-        font-size: 12px;
+        font-size: 16px;
     }
 }
   
 /*anaglypto page styles*/
 .anaglypto-description {
-    font-size: 13px;
-    line-height: 13px;
+    font-size: 17px;
+    line-height: 17px;
     padding-top: 12px;
     padding-right: 2px;
     text-align: right;
@@ -758,8 +746,8 @@ video{
 .anaglypto-panel-info {
     padding-top: 10px;
     padding-right: 2px;
-    font-size: 13px;
-    line-height: 18px;
+    font-size: 17px;
+    line-height: 24px;
     text-align: right;
 }
 
@@ -790,7 +778,7 @@ video{
     padding: 0;
     border: 1px solid #999;
     background: transparent;
-    font-size: 13px;
+    font-size: 17px;
     cursor: pointer;
 }
 
@@ -802,15 +790,15 @@ video{
 
 .anaglypto-link {
     margin-top: 10px;
-    font-size: 12px;
-    line-height: 18px;
+    font-size: 16px;
+    line-height: 24px;
     text-align: left;
 }
 
 /* caption under each Anaglypto detail photo */
 .detail-label {
-    font-size: 13px;
-    line-height: 13px;
+    font-size: 17px;
+    line-height: 17px;
     padding-top: 12px;
     padding-right: 2px;
     text-align: right;
@@ -818,7 +806,7 @@ video{
 
 @media (max-width:767.98px){
     .anaglypto-description {
-        font-size: 12px;
+        font-size: 16px;
     }
 }
 
@@ -891,9 +879,9 @@ height: 300px;
 
 /*footer styles*/
 .footer{
-    font-size: 14px;
+    font-size: 18px;
     text-align: right;
-    line-height: 20px;
+    line-height: 26px;
     /* background-color: #343a40; */
     padding: 6px 0;
     color: #efefef;
@@ -917,7 +905,7 @@ height: 300px;
 }
 
 .sm-icon {
-    font-size: 18px;
+    font-size: 24px;
     color: #efefef;
 
 }
@@ -932,14 +920,14 @@ height: 300px;
 
 @media (max-width: 767px) {
     .footer{
-        font-size: 13px;
+        font-size: 17px;
     }
 }
 
 /*bottom language menu*/
 #languageNavBar .nav-link {
     padding: 0px 6px;
-    font-size: 16px;
+    font-size: 21px;
     color: #b6b6b6;
 } 
 
@@ -1075,13 +1063,13 @@ height: 300px;
 .nav-sidemenu .nav > li[data-pages^="idealreader"] > a,
 .nav-sidemenu .nav > li[data-pages^="phenomena"] > a,
 .nav-sidemenu .nav > li.menu-camara > a {
-    font-size: 14px;
-    line-height: 18px;
+    font-size: 18px;
+    line-height: 24px;
 }
 /* amen, the whole work: first in the side menu, a little larger */
 .nav-sidemenu .nav > li.menu-amen > a {
-    font-size: 16px;
-    line-height: 20px;
+    font-size: 21px;
+    line-height: 26px;
 }
 /* the three part titles (idEal wItness wAnted, saturAted phenOmena facAdes, cAmara) slightly heavier than the other entries (400 instead of 300); the open page stays bold */
 .nav-sidemenu .nav > li[data-pages^="idealreader"]:not(.active) > a,
@@ -1094,7 +1082,7 @@ height: 300px;
 .nav-sidemenu .nav > li[data-pages="casamias.html"] > a,
 .nav-sidemenu .nav > li[data-pages="anaglypto.html"] > a,
 .nav-sidemenu .nav > li[data-pages="forallthatarenot.html"] > a {
-    font-size: 13px;
+    font-size: 17px;
 }
 .ir-grid{
     justify-content: center;
@@ -1104,8 +1092,8 @@ height: 300px;
 
 /* In nomine Dei: the poems under "Pages:" in the size of the "Pages:" line, words run together */
 .page-text{
-    font-size: 12px;
-    line-height: 18px;
+    font-size: 16px;
+    line-height: 24px;
     text-align: left;
     overflow-wrap: anywhere;
     word-break: break-all;
@@ -1142,15 +1130,15 @@ html[lang="el"] .tetradio-description .cover-text {
     top: calc(var(--h) + 8px);
     text-align: justify;
     text-align-last: left;
-    font-size: 12px;
-    line-height: 18px;
+    font-size: 17px;
+    line-height: 24px;
 }
 @media (max-width: 767px){
     .ir-wrap{
         --h: calc((100vw - 60px) / 1.5);
         --gap: 12px;
     }
-    .ir-caption{ font-size: 10px; line-height: 14px; }
+    .ir-caption{ position: static; width: auto; margin-top: 10px; }
 }
 .ir-caption .ir-line{ display: block; white-space: nowrap; }
 .ir-caption a{ color: inherit; text-decoration: none; }
@@ -1165,8 +1153,8 @@ html[lang="el"] .tetradio-description .cover-text {
     opacity: 0; transition: opacity 0.6s ease;
 }
 .fatan-box img.on{ opacity: 1; }
-.fatan-caption{ margin-top: 6px; font-size: 12px; line-height: 18px; white-space: nowrap; }
-@media (max-width: 767px){ .fatan-caption{ font-size: 10px; line-height: 14px; } }
+.fatan-caption{ margin-top: 6px; font-size: 16px; line-height: 24px; white-space: nowrap; }
+@media (max-width: 767px){ .fatan-caption{ font-size: 13px; line-height: 18px; } }
 
 /* side menu: works that belong together sit closer
    (in nOmine DEI / lOgos / CasaMIaS, and anAglypto / for All that Are not) */
@@ -1214,6 +1202,22 @@ html[lang="el"] .tetradio-description .cover-text {
 }
 .amen-show img.on{
     opacity: 1;
+}
+/* bio: the picture is one in nOmine DEI page wide (--pw, set by js/bio.js); the CV link under it, always in sight */
+.bio-wrap .bio-side{
+    flex: 0 0 var(--pw);
+    width: var(--pw);
+}
+.bio-wrap .bio-folio{ width: 100%; }
+@media (max-width: 767px){
+    .bio-wrap .bio-side, .bio-wrap .amen-text{ flex: none; width: 100%; }
+}
+/* bio on a computer: the text is as tall as the picture and scrolls inside, with a thin grey bar */
+@media (min-width: 768px){
+    .amen-wrap.bio-wrap .amen-text{ height: var(--ph); overflow-y: auto; padding-right: 12px; scrollbar-width: thin; scrollbar-color: #c8c8c8 transparent; }
+    .amen-wrap.bio-wrap .amen-text::-webkit-scrollbar{ width: 6px; }
+    .amen-wrap.bio-wrap .amen-text::-webkit-scrollbar-thumb{ background: #c8c8c8; border-radius: 3px; }
+    .amen-wrap.bio-wrap .amen-text::-webkit-scrollbar-track{ background: transparent; }
 }
 .amen-text{
     /* width and line spacing set by js/amen.js so that the text is as tall as the picture */
@@ -1304,8 +1308,8 @@ html[lang="el"] .tetradio-description .cover-text {
     align-items: center;
     text-align: center;
     padding-top: 6px;
-    font-size: 12px;
-    line-height: 15px;
+    font-size: 16px;
+    line-height: 20px;
 }
 .amen-col a{
     color: inherit;
@@ -1319,23 +1323,23 @@ html[lang="el"] .tetradio-description .cover-text {
 }
 /* the part, on the same line as the name of the work */
 .amen-col-part{
-    font-size: 10px;
+    font-size: 13px;
 }
 .amen-col-work{
-    font-size: 11px;
-    line-height: 14px;
+    font-size: 14px;
+    line-height: 18px;
 }
 /* (τα μερικΑ): not a link, in the size of the part label */
 .amen-col-sub{
-    font-size: 10px;
-    line-height: 13px;
+    font-size: 13px;
+    line-height: 17px;
 }
 @media (max-width: 767px){
     .amen-opsi{ flex-basis: 100%; width: 100%; }
-    .amen-col{ font-size: 10px; line-height: 13px; }
-    .amen-col-part{ font-size: 9px; }
-    .amen-col-sub{ font-size: 9px; line-height: 12px; }
-    .amen-col-work{ font-size: 10px; }
+    .amen-col{ font-size: 13px; line-height: 17px; }
+    .amen-col-part{ font-size: 12px; }
+    .amen-col-sub{ font-size: 12px; line-height: 16px; }
+    .amen-col-work{ font-size: 13px; }
 }
 
 /* amen: the theoretical dimension of the artistic practice, under the elevation; three chapters that open on a click */
@@ -1347,8 +1351,8 @@ html[lang="el"] .tetradio-description .cover-text {
 }
 .amen-theory-title{
     white-space: pre-wrap;
-    font-size: 15px;
-    line-height: 22px;
+    font-size: 20px;
+    line-height: 29px;
     font-weight: 400;
     /* spread over the whole width */
     text-align: justify;
@@ -1360,8 +1364,8 @@ html[lang="el"] .tetradio-description .cover-text {
 .amen-chapter summary{
     cursor: pointer;
     padding: 9px 0;
-    font-size: 14px;
-    line-height: 20px;
+    font-size: 18px;
+    line-height: 26px;
     list-style: none;
 }
 .amen-chapter summary::-webkit-details-marker{
@@ -1390,8 +1394,8 @@ html[lang="el"] .tetradio-description .cover-text {
     color: inherit;
 }
 .amen-notes{
-    font-size: 11px;
-    line-height: 15px;
+    font-size: 14px;
+    line-height: 20px;
     border-top: 1px solid #ccc;
     padding-top: 8px;
     margin-top: 14px;
@@ -1406,7 +1410,7 @@ html[lang="el"] .tetradio-description .cover-text {
 }
 @media (max-width: 767px){
     .amen-theory{ flex-basis: 100%; width: 100%; }
-    .amen-theory-title{ font-size: 12px; line-height: 18px; }
+    .amen-theory-title{ font-size: 16px; line-height: 24px; }
     .amen-chapter-body{ padding-left: 0; }
 }
 /* cAmara: the theoretical dimension of the artistic practice, title without the grey background */
@@ -1434,9 +1438,9 @@ html[lang="el"] .tetradio-description .cover-text {
 }
 @media (max-width: 1500px){
     .amen-opsi-cols{ gap: 4px; }
-    .amen-col{ font-size: 11px; }
-    .amen-col-part, .amen-col-sub{ font-size: 9px; }
-    .amen-col-work{ font-size: 10px; }
+    .amen-col{ font-size: 14px; }
+    .amen-col-part, .amen-col-sub{ font-size: 12px; }
+    .amen-col-work{ font-size: 13px; }
 }
 @media (max-width: 767px){
     .amen-opsi-cols{ flex-direction: column; gap: 6px; }
@@ -1503,7 +1507,9 @@ html[lang="el"] .tetradio-description .cover-text {
 .vimeo-text .vimeo-poem{
     text-align: justify;
 }
-@media (min-width: 992px){
+/* the text to the right of the video, as tall as the video, with a scroll bar: only where both fit side by side;
+   on narrower screens the text and the credit line go under the video */
+@media (min-width: 1280px){
     /* the text to the right of the video, as tall as the video, with a scroll bar */
     .logoria-container{
         width: auto;
@@ -1533,9 +1539,13 @@ html[lang="el"] .tetradio-description .cover-text {
 }
 .vimeo-poem p.vimeo-credit{
     text-align: right;
-    white-space: nowrap;   /* size set by js/logoria-credit.js */
-    margin-bottom: 0 !important;   /* level with the bottom of the video */
-    line-height: 1 !important;
+    margin-bottom: 0 !important;
+}
+@media (min-width: 1280px){
+    .vimeo-poem p.vimeo-credit{
+        white-space: nowrap;   /* one line, size set by js/logoria-credit.js */
+        line-height: 1 !important;   /* level with the bottom of the video */
+    }
 }
 @media (min-width: 992px){
     /* the whole a little lower */
@@ -1547,11 +1557,17 @@ html[lang="el"] .tetradio-description .cover-text {
 @media (min-width: 992px){
     .wavescript-container.logoria-container{
         margin-left: auto;
-        grid-template-columns: 725px 500px;   /* the credit line is longer: room for it at the logOria size */
+        width: 725px;
     }
     .wavescript-container.logoria-container .vimeo-container{
         width: 725px;
         height: 544px;
+    }
+}
+@media (min-width: 1280px){
+    .wavescript-container.logoria-container{
+        width: auto;
+        grid-template-columns: 725px 500px;   /* the credit line is longer: room for it at the logOria size */
     }
     .wavescript-container.logoria-container .vimeo-poem{
         height: 544px;
@@ -1578,15 +1594,15 @@ html[lang="el"] .tetradio-description .cover-text {
     width: calc(2 * var(--pw));
 }
 /* amen: the text opens on a click on "+ amen", like the chapters of cAmara, in the normal type size */
-.amen-wrap details.amen-text{ font-size: 13px; line-height: 18px; }
+.amen-wrap details.amen-text{ font-size: 17px; line-height: 24px; }
 .amen-wrap details.amen-text .amen-chapter-body{ padding-left: 18px; }
 .amen-wrap details.amen-text summary{ padding-top: 0; }
 /* amen: book 1, under it book 2, then "+ amen" in the middle (larger), then the text when opened and the elevation */
 @media (max-width: 767px){ .amen-books{ flex-direction: column; } .amen-books .amen-show{ flex: none; } }
 .amen-wrap details.amen-text{ flex: 0 0 var(--bw); width: var(--bw); }
 .amen-wrap details.amen-text > summary{
-    font-size: 18px;
-    line-height: 26px;
+    font-size: 24px;
+    line-height: 34px;
     text-align: center;
     padding: 6px 0;
 }
@@ -1605,8 +1621,8 @@ body:not(.ir-open) .ir-text-below{ display: none !important; }
     background: none;
     color: inherit;
     font: inherit;
-    font-size: 13px;
-    line-height: 18px;
+    font-size: 17px;
+    line-height: 24px;
     cursor: pointer;
 }
 .ir-toggle:hover{ text-decoration: underline; }

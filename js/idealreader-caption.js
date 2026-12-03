@@ -1,8 +1,5 @@
-/* The work "ideal reader wanted": the line with the three titles under the books.
-   The text is split into two lines of about the same length (at the space that balances them best),
-   and each line is spaced out letter by letter to the full width, so both lines have the same length.
-   If the two halves do not fit (narrow screens), the text stays as normal justified text.
-   Each title (with its year) is a link to the work; the titles are separated by " - ". */
+/* The work "ideal reader wanted": the line with the three titles under the books, as justified text
+   in the type size of the rest of the site. Each title (with its year) is a link to the work; the titles are separated by " - ". */
 (function () {
     var cap = document.querySelector('.ir-caption');
     if (!cap) { return; }
@@ -33,42 +30,15 @@
         if (pos < end) { el.appendChild(document.createTextNode(full.slice(pos, end))); }
     }
 
+    /* the line keeps the type size of the rest of the site, justified to the width of in nOmine DEI;
+       the wrap leaves room under the books for as many lines as it takes */
+    var wrap = cap.closest('.ir-wrap');
     function fit() {
         cap.textContent = '';
-        var probe = document.createElement('span');
-        probe.style.whiteSpace = 'nowrap';
-        cap.appendChild(probe);
-        function width(s) { probe.textContent = s; return probe.getBoundingClientRect().width; }
-        var W = cap.getBoundingClientRect().width;
-        var best, w1, w2;
-        /* always two lines: if the two halves do not fit, the type gets smaller (down to 7px) */
-        cap.style.fontSize = '';
-        var size = parseFloat(getComputedStyle(cap).fontSize);
-        for (; size >= 7; size -= 0.25) {
-            cap.style.fontSize = size + 'px';
-            var bestDiff = Infinity; best = -1;
-            for (var i = full.indexOf(' '); i !== -1; i = full.indexOf(' ', i + 1)) {
-                if (full.charAt(i - 1) === '-' || full.charAt(i + 1) === '-') { continue; } /* never break next to the dash */
-                var a = width(full.slice(0, i)), b = width(full.slice(i + 1));
-                if (Math.abs(a - b) < bestDiff) { bestDiff = Math.abs(a - b); best = i; w1 = a; w2 = b; }
-            }
-            if (best >= 0 && w1 <= W && w2 <= W) { break; }
-        }
-        cap.textContent = '';
-        if (best < 0 || w1 > W || w2 > W) { cap.style.fontSize = ''; fill(cap, 0, full.length); return; }
-        [[0, best], [best + 1, full.length]].forEach(function (r, k) {
-            var s = full.slice(r[0], r[1]);
-            var line = document.createElement('span');
-            line.className = 'ir-line';
-            fill(line, r[0], r[1]);
-            var extra = W - (k ? w2 : w1), n = s.length;
-            if (n > 1 && extra > 0) {
-                var ls = extra / (n - 1);
-                line.style.letterSpacing = ls + 'px';
-                line.style.marginRight = -ls + 'px';
-            }
-            cap.appendChild(line);
-        });
+        fill(cap, 0, full.length);
+        if (!wrap) { return; }
+        if (getComputedStyle(cap).position !== 'absolute') { wrap.style.paddingBottom = ''; return; }   /* phones: the line simply follows the books */
+        wrap.style.paddingBottom = Math.max(26, cap.offsetHeight - 6) + 'px';
     }
 
     var t;

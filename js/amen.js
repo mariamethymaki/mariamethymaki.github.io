@@ -51,7 +51,7 @@
         if (!text || !opsi) { return; }
         text.style.fontSize = ''; text.style.lineHeight = '';
         if (narrow) { return; }
-        var H = opsi.offsetHeight, fs = 13;
+        var H = opsi.offsetHeight, fs = 17;
         function set(x) { text.style.fontSize = x + 'px'; text.style.lineHeight = (x * 1.4) + 'px'; }
         set(fs);
         while (text.offsetHeight > H && fs > 6) { fs -= 0.1; set(fs); }
