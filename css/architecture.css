@@ -1,20 +1,5 @@
 /* Architecture flip-book */
-@font-face {
-  font-family: 'artitextures basic';
-  src: url('../fonts/artitextures-basic-min.woff2') format('woff2'), url('../fonts/artitextures-basic-min.woff') format('woff');
-  font-weight: 300; font-style: normal; font-display: swap;
-}
-@font-face {
-  font-family: 'artitextures basic';
-  src: url('../fonts/artitextures-basic.woff2') format('woff2'), url('../fonts/artitextures-basic.woff') format('woff');
-  font-weight: 400; font-style: normal; font-display: swap;
-}
-@font-face {
-  font-family: 'artitextures basic';
-  src: url('../fonts/artitextures-basic-max.woff2') format('woff2'), url('../fonts/artitextures-basic-max.woff') format('woff');
-  font-weight: 700; font-style: normal; font-display: swap;
-}
-.arch-wrap { padding: 20px 12px 10px; }
+.arch-wrap { padding: 20px 12px 10px; font-weight: 300; letter-spacing: normal; } /* this page keeps its own sizes */
 .arch-stage { perspective: 2600px; display: flex; justify-content: center; }
 #archbook { position: relative; transition: transform .6s ease; box-shadow: 0 24px 50px -22px rgba(0,0,0,.35); }
 #archbook .leaf { position: absolute; top: 0; left: 50%; width: 50%; height: 100%; transform-origin: left center;
